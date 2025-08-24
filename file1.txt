@@ -1,0 +1,2 @@
+saya menambahkan file baru yaitu file1.txt
+nambah baris baru wlee di file1.txt

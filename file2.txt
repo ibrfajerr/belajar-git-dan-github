@@ -1,2 +1,0 @@
-ini file kedua bernama file2.txt
-hayolo ada baris baru apacoba di file2.txt
